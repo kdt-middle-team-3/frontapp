@@ -10,13 +10,13 @@ import ReactQueryProvider from "@/providers/ReactQueryProvider";
 const geist = Geist({subsets:['latin'],variable:'--font-sans'});
 
 export const metadata: Metadata = {
-  title: "Next Project",
-  description: "재밌게 공부하는 Next 16!",
+  title: "마음 일기",
+  description: "오늘의 마음을 기록하는 일기",
 }
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en" className={cn(pretendard.variable, "font-sans", geist.variable)}>
+    <html lang="ko" className={cn(pretendard.variable, "font-sans", geist.variable)}>
       <body className="font-pretendard">
         <ReactQueryProvider>
           {children}
